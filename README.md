@@ -37,4 +37,4 @@ Where to discover learning resources about Zanzibar.
 
 ## Contributing
 
-Your contributions are always welcome! Please take a look at the [contribution guidelines](https://github.com/cerberauth/awesome-zanzibar/blob/master/CONTRIBUTING.md) first.
+Your contributions are always welcome! Please take a look at the [contribution guidelines](https://github.com/cerberauth/awesome-zanzibar/blob/main/CONTRIBUTING.md) first.
